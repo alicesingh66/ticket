@@ -1,0 +1,19 @@
+Assignment/
+│
+├── data/
+│   └── ai_dev_assignment_tickets_complex_1000.xls
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── train_issue_model.py
+│   ├── train_urgency_model.py
+│   ├── entity_extraction.py
+│   └── predict.py
+│
+├── models/
+│   ├── issue_model.pkl
+│   └── urgency_model.pkl
+│
+├── main.py
+├── requirements.txt
+└── README.md
